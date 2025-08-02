@@ -1,0 +1,50 @@
+number = [1,2,3,4,5]
+fruits = ["apple", "banana", "mango"]
+mixed = ["Ong", 18, 3.87, "FOCS", True]
+
+#json, csv
+
+student_details = ["Bob", 22, "Engineering", 3.85, True, ["Python", "Java"]]
+#unpacking list
+name, age, major, cgpa, is_active, skills = student_details
+print(f"Name: {name}\nAgeL {age}")
+
+
+numbers = [1,2,3,4,5,6]
+#unpack the asterisk *
+first, *middle, last = numbers
+print(first) #1
+print(middle) # [2,3,4,5]
+print(last) # 6 
+
+
+first, second, *remaining = numbers
+print(first) #1
+print(middle) # 2 
+print(remaining) # [3,4,5,6]
+
+#creating list from range 
+range_list = list(range(5))
+print(range_list) #[0,1,2,3,4]
+#range dont have index
+#list support list operation (add, remove, find)
+
+#list comprehension 
+#<expression. for <item> in <iterable> if <?condition>
+#expression: how do u want your new list look like
+#item: the variable  in the loop
+#interable: the collection to loop
+#condition (optionncal): filter item 
+square_list = [i**2 for i in range(1,6)]
+print(square_list)
+
+even_square_list = [i**2 for i in range(1,6) if i % 2 == 0 ]
+print(even_square_list)
+
+#list operation
+fruits = ["apple", "banana", "grape"]
+fruits = fruits + ["mango"]
+fruits.append("mangosteen") #add to end 
+fruits.insert(1,"apple2") #insert to index 1
+fruits.extend(["durian", "peach"]) #insert multiple element
+fruits.remove("apple") #remove element 
